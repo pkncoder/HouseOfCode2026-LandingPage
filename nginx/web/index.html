@@ -43,7 +43,7 @@
                     <h1>Light Teachings</h1>
                     <p
                         class="lead text-secondary mx-auto mb-5"
-                        style="max-width: 750px"
+                        style="max-width: 750px; color: rgb(160, 160, 160) !important;"
                     >
                         Demystifying the physics of light through real-time ray
                         tracing and interactive GPU rendering on MacOS.
@@ -360,12 +360,12 @@
             scene.add(group);
 
             // Inner glowing sphere
-            const coreGeom = new THREE.SphereGeometry(1.8, 64, 64);
+            const coreGeom = new THREE.SphereGeometry(1.8, 64, 14);
             const coreMat = new THREE.MeshStandardMaterial({
                 color: 0x007aff,
-                emissive: 0x0044ff,
+                emissive: 0x004477,
                 emissiveIntensity: 2,
-                roughness: 0,
+                roughness: 1,
                 metalness: 1,
             });
             const core = new THREE.Mesh(coreGeom, coreMat);
