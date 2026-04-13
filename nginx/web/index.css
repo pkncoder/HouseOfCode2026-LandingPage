@@ -91,6 +91,16 @@ body {
     transition: transform 0.3s ease;
 }
 
+.glass-btn {
+    background: rgba(10, 10, 10, 0.6) !important;
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    backdrop-filter: blur(15px) saturate(150%);
+    padding: 2.5rem;
+    transition: transform 0.3s ease;
+    color: white;
+}
+
 .badge-house {
     background: linear-gradient(90deg, #ff9f0a, #ff375f);
     padding: 0.5rem 1.2rem;
@@ -132,6 +142,13 @@ h1 {
     text-decoration: none;
     display: inline-block;
     text-align: center;
+    transition-duration: 0.4s;
+    min-width: 15%;
+}
+
+.btn-custom:hover {
+    background: rgba(45, 45, 45, 0.6) !important;
+    transform: translateX(0) translateY(0) translateZ(0) scale(1.1) !important;
 }
 
 .btn-github {
