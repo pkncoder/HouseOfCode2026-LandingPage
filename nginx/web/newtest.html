@@ -30,7 +30,7 @@
 
         <nav class="navbar navbar-dark py-4">
             <div class="container">
-                <a class="navbar-brand" href="#">Kia Preston</a>
+                <a class="navbar-brand" href="#"></a>
                 <span class="badge-house"
                     >2026 Congressional App Challenge Winner</span
                 >
@@ -415,9 +415,9 @@
             const coreGeom = new THREE.SphereGeometry(1.6, 64, 64);
             const coreMat = new THREE.MeshStandardMaterial({
                 color: 0x007aff,
-                emissive: 0x0044ff,
+                emissive: 0x004477,
                 emissiveIntensity: 2,
-                roughness: 0,
+                roughness: 1,
                 metalness: 1,
             });
             const core = new THREE.Mesh(coreGeom, coreMat);
@@ -446,7 +446,7 @@
                 new THREE.BufferAttribute(coords, 3),
             );
             const partMat = new THREE.PointsMaterial({
-                size: 0.008,
+                size: 0.03,
                 color: 0xffffff,
                 transparent: true,
                 opacity: 0.5,
