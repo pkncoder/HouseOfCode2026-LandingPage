@@ -64,7 +64,7 @@
             </div>
         </header>
 
-        <main class="container mb-5">
+        <main class="container mb-0">
             <div class="row g-4">
                 <section class="container mb-5">
                     <div class="row g-5">
@@ -121,7 +121,12 @@
                             <div class="glass-card creator-card">
                                 <div class="profile-hex">KP</div>
                                 <h3 class="h4 fw-bold text-white mb-1">
-                                    Kia Preston
+                                    <a
+                                        class="no-text-decoration"
+                                        href="mailto:alex.h.preston@gmail.com"
+                                    >
+                                        Kia Preston &#128232;
+                                    </a>
                                 </h3>
                                 <p class="text-primary small fw-semibold mb-4">
                                     Developer & Graphics Enthusiast
@@ -163,8 +168,8 @@
                         </div>
                     </div>
                 </section>
-                <div class="col-12">
-                    <section class="py-5 my-5">
+                <div class="col-12 mb-0 pb-0">
+                    <section class="pt-5 mt-5">
                         <div class="container">
                             <div class="row mb-5 glass-card">
                                 <div class="col-12 text-center">
@@ -338,12 +343,10 @@
                 </div>
             </div>
 
-            <div class="row mb-0 pt-5" style="margin-top: 25vh">
+            <div class="row mb-0 pb-5">
                 <div class="col-12 text-center">
-                    <h2 class="mb-4">Explore the Project</h2>
-                    <div
-                        class="d-flex flex-wrap justify-content-center gap-3 mb-5"
-                    >
+                    <h2>Explore the Project</h2>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
                         <a
                             href="https://github.com/pkncoder/Light-Teachings"
                             class="glass-btn btn-custom"
@@ -409,7 +412,7 @@
             scene.add(group);
 
             // Inner glowing sphere
-            const coreGeom = new THREE.SphereGeometry(1.8, 64, 64);
+            const coreGeom = new THREE.SphereGeometry(1.6, 64, 64);
             const coreMat = new THREE.MeshStandardMaterial({
                 color: 0x007aff,
                 emissive: 0x0044ff,
@@ -421,7 +424,7 @@
             group.add(core);
 
             // Outer "Fresnel" Wireframe (Simulating light paths)
-            const wireGeom = new THREE.IcosahedronGeometry(2.2, 2); // Techy triangular look
+            const wireGeom = new THREE.IcosahedronGeometry(2.0, 2); // Techy triangular look
             const wireMat = new THREE.MeshBasicMaterial({
                 color: 0x007aff,
                 wireframe: true,
