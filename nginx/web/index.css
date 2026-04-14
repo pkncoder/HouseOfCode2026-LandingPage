@@ -249,3 +249,59 @@ h1 {
     z-index: -2; /* Behind everything */
     pointer-events: none;
 }
+
+/* Asymmetrical Grid Adjustments */
+.vision-section {
+    position: relative;
+    z-index: 1;
+}
+
+.creator-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.2) !important;
+    margin-top: 6rem; /* Stagger it lower than the Vision card */
+}
+
+.profile-hex {
+    width: 90px;
+    height: 80px;
+    background: var(--primary);
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+    font-size: 1.5rem;
+    box-shadow: 0 0 20px rgba(0, 122, 255, 0.4);
+}
+/* Vision Tags */
+.vision-tag {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.vision-tag:hover {
+    background: rgba(0, 122, 255, 0.1);
+    border-color: var(--primary);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.tag-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--primary);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--primary);
+}
